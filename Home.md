@@ -17,7 +17,7 @@ Upon being checked, the box showing the overall score will be enabled with the o
 disabled. This box can then be altered to check for the raw scores needed for each section of the SAT
 practice test. For example, if the overall score that the user had was “1330” for SAT practice test 6
 and if they wanted to know what scores they required to get a “1400”, all they would need to do is
-check the checkbox, enter “1400” into box that shows the overall score and press the “Submit”
+check the checkbox, enter “1400” into a box that shows the overall score and press the “Submit”
 button. The result will be:
 * Reading score: 35
 * Writing score: 32
@@ -25,3 +25,6 @@ button. The result will be:
 * Math with calculator: 38
 
 ![](https://github.com/stho382/SAT-Score-Calculator/blob/master/UserForm_3.png)
+
+In the case the user wants to return to entering his/her raw scores, all they must do is uncheck the
+checkbox and the textboxes will be enabled again.
