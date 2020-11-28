@@ -8,8 +8,8 @@ textboxes, such as entering text instead of numbers, the model will produce an e
 box in which the overall score is presented is disabled while the user enters the raw scores to
 prevent any alteration of the score by the user.
 
-![](https://github.com/stho382/SAT-Score-Calculator/blob/master/UserForm_1.png)
-![](https://github.com/stho382/SAT-Score-Calculator/blob/master/UserForm_2.png)
+![](https://github.com/stho382/SAT-Score-Calculator/blob/master/wiki-_photos/UserForm_1.png)
+![](https://github.com/stho382/SAT-Score-Calculator/blob/master/wiki-_photos/UserForm_2.png)
 
 Another element added to the same sheet is a checkbox, which is next to the box showing the
 overall score, with the label “Want to know what raw score you need for a better overall score?”
