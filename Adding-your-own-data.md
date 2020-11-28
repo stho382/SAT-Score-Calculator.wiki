@@ -17,5 +17,5 @@
   * **Practice_Test_Number** - _Short Text_
 
 Eg:
-![](https://github.com/stho382/SAT-Score-Calculator/blob/master/Database_1.png)  ![](https://github.com/stho382/SAT-Score-Calculator/blob/master/Database_2.png)
+![](https://github.com/stho382/SAT-Score-Calculator/blob/master/wiki_photos/Database_1.png)  ![](https://github.com/stho382/SAT-Score-Calculator/blob/master/wiki_photos/Database_2.png)
 
